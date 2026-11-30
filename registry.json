@@ -1,11 +1,11 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-11-30T06:17:10.459Z",
+  "updatedAt": "2026-11-30T06:40:49.023Z",
   "plugins": [
     {
       "id": "servers",
       "name": "Servers & Fleet Manager",
-      "version": "1.6.0",
+      "version": "1.6.5",
       "description": "Централизованное управление серверами, servers.yaml, нативный SSH/SFTP, массовая параллельная установка агентов и отправка файлов",
       "author": "Config Studio Team",
       "icon": "server",
@@ -272,7 +272,7 @@
     {
       "id": "glance",
       "name": "Glance Studio",
-      "version": "1.0.2",
+      "version": "1.0.1",
       "description": "Среда разработки дашбордов Glance: Split Preview, каталог Community Widgets с diff, $include навигация и линтер, автозакладки Alt+B, синхронизация с Traefik (batchRead/SFTP) и нативное обновление Baremetal/Docker",
       "author": "Config Studio Team",
       "icon": "📊",
