@@ -1,11 +1,11 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-11-30T05:38:47.524Z",
+  "updatedAt": "2026-11-30T06:17:10.459Z",
   "plugins": [
     {
       "id": "servers",
       "name": "Servers & Fleet Manager",
-      "version": "1.6.5",
+      "version": "1.6.0",
       "description": "Централизованное управление серверами, servers.yaml, нативный SSH/SFTP, массовая параллельная установка агентов и отправка файлов",
       "author": "Config Studio Team",
       "icon": "server",
