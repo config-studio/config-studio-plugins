@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-11-29T20:17:46.698Z",
+  "updatedAt": "2026-11-30T04:59:28.350Z",
   "plugins": [
     {
       "id": "servers",
@@ -108,7 +108,7 @@
       "id": "web-devkit",
       "name": "Web DevKit",
       "version": "1.5.0",
-      "description": "HTML & PHP Live Preview с рендерингом в реальном времени, симуляцией вкладки Chrome, сервером :8085, словарями HTML5/PHP, автозакрытием тегов, DOM-линтером и веб-шаблонами",
+      "description": "HTML & PHP Live Preview с рендерингом в реальном времени, симуляцией вкладки Chrome, сервером :8085, словарями HTML5/PHP, автозакрытием тегов, DOM-линтером и библиотекой веб-шаблонов",
       "author": "Config Studio Team",
       "icon": "🌐",
       "downloadUrl": "https://github.com/config-studio/config-studio-web-devkit/releases/latest/download/web-devkit.cspkg",
@@ -273,7 +273,7 @@
       "id": "glance",
       "name": "Glance Studio",
       "version": "1.0.0",
-      "description": "Среда разработки дашбордов Glance: Split Preview, каталог Community Widgets с diff, $include навигация и линтер, автозакладки Alt+B, синхронизация с Traefik и нативное обновление Baremetal/Docker",
+      "description": "Среда разработки дашбордов Glance: Split Preview, каталог Community Widgets с diff, $include навигация и линтер, автозакладки Alt+B, синхронизация с Traefik (batchRead/SFTP) и нативное обновление Baremetal/Docker",
       "author": "Config Studio Team",
       "icon": "📊",
       "downloadUrl": "https://github.com/config-studio/config-studio-glance/releases/latest/download/glance.cspkg",
@@ -289,7 +289,13 @@
           "description": "Glance Dashboard Studio: Split Preview, Community Widgets diff catalog, $include linter, Alt+B bookmarks, and Traefik sync"
         }
       },
-      "tags": ["Glance", "Dashboard", "Widgets", "Bookmarks", "YAML"],
+      "tags": [
+        "Glance",
+        "Dashboard",
+        "Widgets",
+        "Bookmarks",
+        "YAML"
+      ],
       "minAppVersion": "2.3.6"
     },
     {
@@ -312,7 +318,13 @@
           "description": "Docker Compose Studio: non-blocking compose config warnings, Local/SSH/Agent execution, Split panel & logs"
         }
       },
-      "tags": ["Docker", "Compose", "Containers", "Logs", "YAML"],
+      "tags": [
+        "Docker",
+        "Compose",
+        "Containers",
+        "Logs",
+        "YAML"
+      ],
       "minAppVersion": "2.3.6"
     },
     {
@@ -335,14 +347,19 @@
           "description": "Systemd Unit Studio: services control panel, basic unit generator, systemd-analyze linter, and journalctl streaming"
         }
       },
-      "tags": ["Systemd", "Linux", "Services", "Journalctl"],
+      "tags": [
+        "Systemd",
+        "Linux",
+        "Services",
+        "Journalctl"
+      ],
       "minAppVersion": "2.3.6"
     },
     {
       "id": "crontab",
       "name": "Crontab Studio",
       "version": "1.0.0",
-      "description": "Человекочитаемый планировщик Cron: конструктор интервалов без цифр, перевод на русский язык (Humanizer), расчёт 5 запусков, поддержка @reboot/crontab -l (Local/SSH/Agent), линтер и тестовый запуск",
+      "description": "Человекочитаемый планировщик Cron: конструктор интервалов без заучивания цифр, перевод на русский язык (Humanizer), расчёт 5 запусков, поддержка @reboot/crontab -l (Local/SSH/Agent), линтер и тестовый запуск",
       "author": "Config Studio Team",
       "icon": "⏰",
       "downloadUrl": "https://github.com/config-studio/config-studio-crontab/releases/latest/download/crontab.cspkg",
@@ -358,7 +375,12 @@
           "description": "Visual Crontab Studio: interval builder, Russian humanizer, next 5 runs calculator, linter, and test runner"
         }
       },
-      "tags": ["Cron", "Crontab", "Scheduler", "Linux"],
+      "tags": [
+        "Cron",
+        "Crontab",
+        "Scheduler",
+        "Linux"
+      ],
       "minAppVersion": "2.3.6"
     },
     {
@@ -381,7 +403,12 @@
           "description": "File Explorer Clipboard (Ctrl+C/X/V), Ctrl+Click multi-select, and file paste with postfix collision resolution"
         }
       },
-      "tags": ["Explorer", "Clipboard", "Files", "Multi-select"],
+      "tags": [
+        "Explorer",
+        "Clipboard",
+        "Files",
+        "Multi-select"
+      ],
       "minAppVersion": "2.3.6"
     }
   ]
