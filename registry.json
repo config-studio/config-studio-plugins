@@ -107,8 +107,8 @@
     {
       "id": "web-devkit",
       "name": "Web DevKit",
-      "version": "1.4.0",
-      "description": "HTML & PHP Live Preview с рендерингом в реальном времени (Real-Time Keystroke Rendering), симуляцией вкладки Chrome, сервером :8085, AST-структурой и автодополнением",
+      "version": "1.5.0",
+      "description": "HTML & PHP Live Preview с рендерингом в реальном времени, симуляцией вкладки Chrome, сервером :8085, словарями HTML5/PHP, автозакрытием тегов, DOM-линтером и веб-шаблонами",
       "author": "Config Studio Team",
       "icon": "🌐",
       "downloadUrl": "https://github.com/config-studio/config-studio-web-devkit/releases/latest/download/web-devkit.cspkg",
@@ -117,11 +117,11 @@
       "locales": {
         "ru": {
           "name": "Web DevKit",
-          "description": "Живой предпросмотр HTML/PHP с вкладкой браузера Chrome, рендеринг в реальном времени на каждый ввод, веб-сервер :8085, AST-структура и автодополнение Monaco"
+          "description": "Живой предпросмотр HTML/PHP с вкладкой Chrome, рендеринг в реальном времени на каждый ввод, веб-сервер :8085, словари HTML5/PHP, автозакрытие тегов, DOM-линтер и шаблоны Blueprints"
         },
         "en": {
           "name": "Web DevKit",
-          "description": "HTML & PHP Live Preview with Chrome browser tab simulation, real-time keystroke rendering, :8085 server, AST structure, and Monaco completions"
+          "description": "HTML & PHP Live Preview with Chrome tab simulation, real-time keystroke rendering, :8085 server, HTML5/PHP dictionaries, tag auto-closing, DOM linter, and Blueprints library"
         }
       },
       "tags": [
@@ -129,7 +129,10 @@
         "PHP",
         "Live Preview",
         "Real-Time",
-        "Server"
+        "Server",
+        "DOM Linter",
+        "Blueprints",
+        "Autoclose"
       ],
       "minAppVersion": "2.3.6"
     },
@@ -264,6 +267,121 @@
         "Routing",
         "YAML"
       ],
+      "minAppVersion": "2.3.6"
+    },
+    {
+      "id": "glance",
+      "name": "Glance Studio",
+      "version": "1.0.0",
+      "description": "Среда разработки дашбордов Glance: Split Preview, каталог Community Widgets с diff, $include навигация и линтер, автозакладки Alt+B, синхронизация с Traefik и нативное обновление Baremetal/Docker",
+      "author": "Config Studio Team",
+      "icon": "📊",
+      "downloadUrl": "https://github.com/config-studio/config-studio-glance/releases/latest/download/glance.cspkg",
+      "homepage": "https://github.com/config-studio/config-studio-glance",
+      "official": true,
+      "locales": {
+        "ru": {
+          "name": "Glance Studio",
+          "description": "Среда дашбордов Glance: Split Preview, каталог Community Widgets с diff, $include, закладки Alt+B и Traefik sync"
+        },
+        "en": {
+          "name": "Glance Studio",
+          "description": "Glance Dashboard Studio: Split Preview, Community Widgets diff catalog, $include linter, Alt+B bookmarks, and Traefik sync"
+        }
+      },
+      "tags": ["Glance", "Dashboard", "Widgets", "Bookmarks", "YAML"],
+      "minAppVersion": "2.3.6"
+    },
+    {
+      "id": "docker",
+      "name": "Docker & Compose Studio",
+      "version": "1.0.0",
+      "description": "Среда Docker Compose: неблокирующая проверка docker compose config со строчными предупреждениями, поддержка Local/SSH/Agent, правая Split-панель управления стеком и минимальный конструктор сервисов",
+      "author": "Config Studio Team",
+      "icon": "🐳",
+      "downloadUrl": "https://github.com/config-studio/config-studio-docker/releases/latest/download/docker.cspkg",
+      "homepage": "https://github.com/config-studio/config-studio-docker",
+      "official": true,
+      "locales": {
+        "ru": {
+          "name": "Docker & Compose Studio",
+          "description": "Docker Compose: проверка docker compose config (Warning), Local/SSH/Agent, Split-панель контейнеров и логов"
+        },
+        "en": {
+          "name": "Docker & Compose Studio",
+          "description": "Docker Compose Studio: non-blocking compose config warnings, Local/SSH/Agent execution, Split panel & logs"
+        }
+      },
+      "tags": ["Docker", "Compose", "Containers", "Logs", "YAML"],
+      "minAppVersion": "2.3.6"
+    },
+    {
+      "id": "systemd",
+      "name": "Systemd Studio",
+      "version": "1.0.0",
+      "description": "Управление демонами Linux: панель служб в стиле Traefik (запуск, стоп, рестарт, автозапуск), базовый конструктор .service/.timer, валидация systemd-analyze и логи journalctl в Bottom Dock",
+      "author": "Config Studio Team",
+      "icon": "⚙️",
+      "downloadUrl": "https://github.com/config-studio/config-studio-systemd/releases/latest/download/systemd.cspkg",
+      "homepage": "https://github.com/config-studio/config-studio-systemd",
+      "official": true,
+      "locales": {
+        "ru": {
+          "name": "Systemd Studio",
+          "description": "Панель служб (Start/Stop/Restart/Enable/Disable), конструктор Unit-файлов, systemd-analyze и journalctl"
+        },
+        "en": {
+          "name": "Systemd Studio",
+          "description": "Systemd Unit Studio: services control panel, basic unit generator, systemd-analyze linter, and journalctl streaming"
+        }
+      },
+      "tags": ["Systemd", "Linux", "Services", "Journalctl"],
+      "minAppVersion": "2.3.6"
+    },
+    {
+      "id": "crontab",
+      "name": "Crontab Studio",
+      "version": "1.0.0",
+      "description": "Человекочитаемый планировщик Cron: конструктор интервалов без цифр, перевод на русский язык (Humanizer), расчёт 5 запусков, поддержка @reboot/crontab -l (Local/SSH/Agent), линтер и тестовый запуск",
+      "author": "Config Studio Team",
+      "icon": "⏰",
+      "downloadUrl": "https://github.com/config-studio/config-studio-crontab/releases/latest/download/crontab.cspkg",
+      "homepage": "https://github.com/config-studio/config-studio-crontab",
+      "official": true,
+      "locales": {
+        "ru": {
+          "name": "Crontab Studio",
+          "description": "Планировщик Cron: конструктор интервалов, русский Humanizer, 5 ближайших запусков, Linter и Test Run"
+        },
+        "en": {
+          "name": "Crontab Studio",
+          "description": "Visual Crontab Studio: interval builder, Russian humanizer, next 5 runs calculator, linter, and test runner"
+        }
+      },
+      "tags": ["Cron", "Crontab", "Scheduler", "Linux"],
+      "minAppVersion": "2.3.6"
+    },
+    {
+      "id": "explorer-plus",
+      "name": "Explorer Plus",
+      "version": "1.0.0",
+      "description": "Расширенный буфер обмена в проводнике (Ctrl+C / Ctrl+X / Ctrl+V при фокусе на дереве файлов), мультивыбор через Ctrl+Click, вставка с постфиксом _copy и групповые операции над файлами",
+      "author": "Config Studio Team",
+      "icon": "📁",
+      "downloadUrl": "https://github.com/config-studio/config-studio-explorer-plus/releases/latest/download/explorer-plus.cspkg",
+      "homepage": "https://github.com/config-studio/config-studio-explorer-plus",
+      "official": true,
+      "locales": {
+        "ru": {
+          "name": "Explorer Plus",
+          "description": "Буфер обмена проводника (Ctrl+C/X/V), мультивыбор Ctrl+Click и вставка файлов с постфиксом"
+        },
+        "en": {
+          "name": "Explorer Plus",
+          "description": "File Explorer Clipboard (Ctrl+C/X/V), Ctrl+Click multi-select, and file paste with postfix collision resolution"
+        }
+      },
+      "tags": ["Explorer", "Clipboard", "Files", "Multi-select"],
       "minAppVersion": "2.3.6"
     }
   ]
