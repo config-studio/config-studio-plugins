@@ -68,6 +68,11 @@ async function sync() {
           plugin.description = rawManifest.description;
           changed = true;
         }
+        if (rawManifest.minAppVersion && plugin.minAppVersion !== rawManifest.minAppVersion) {
+          console.log(`[${plugin.id}] minAppVersion updated: ${plugin.minAppVersion || 'none'} -> ${rawManifest.minAppVersion}`);
+          plugin.minAppVersion = rawManifest.minAppVersion;
+          changed = true;
+        }
         if (rawManifest.locales) {
           plugin.locales = rawManifest.locales;
           changed = true;
