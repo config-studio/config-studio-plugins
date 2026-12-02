@@ -1,11 +1,11 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-02T12:04:07.243Z",
+  "updatedAt": "2026-12-02T13:36:32.620Z",
   "plugins": [
     {
       "id": "servers",
       "name": "Servers & Fleet Manager",
-      "version": "1.6.6",
+      "version": "1.6.7",
       "description": "Централизованное управление серверами, servers.yaml, нативный SSH/SFTP, массовая параллельная установка агентов и отправка файлов",
       "author": "Config Studio Team",
       "icon": "server",
@@ -225,7 +225,7 @@
     {
       "id": "traefik",
       "name": "Traefik Dynamic Configuration",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "description": "Multi-file rules directory provider, cross-file @file autocomplete, go-to-definition, rules matrix, blueprints and Traefik Doctor",
       "author": "Config Studio Team",
       "icon": "network",
@@ -272,7 +272,7 @@
     {
       "id": "glance",
       "name": "Glance Studio",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Среда разработки дашбордов Glance: Split Preview, каталог Community Widgets с diff, $include навигация и линтер, автозакладки Alt+B, синхронизация с Traefik (batchRead/SFTP) и нативное обновление Baremetal/Docker",
       "author": "Config Studio Team",
       "icon": "📊",
@@ -301,7 +301,7 @@
     {
       "id": "docker",
       "name": "Docker & Compose Studio",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "Среда Docker Compose: неблокирующая проверка docker compose config со строчными предупреждениями, поддержка Local/SSH/Agent, правая Split-панель управления стеком и минимальный конструктор сервисов",
       "author": "Config Studio Team",
       "icon": "🐳",
@@ -330,7 +330,7 @@
     {
       "id": "systemd",
       "name": "Systemd Studio",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Управление демонами Linux: панель служб в стиле Traefik (запуск, стоп, рестарт, автозапуск), базовый конструктор .service/.timer, валидация systemd-analyze и логи journalctl в Bottom Dock",
       "author": "Config Studio Team",
       "icon": "⚙️",
@@ -358,7 +358,7 @@
     {
       "id": "crontab",
       "name": "Crontab Studio",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "Человекочитаемый планировщик Cron: конструктор интервалов без заучивания цифр, перевод на русский язык (Humanizer), расчёт 5 запусков, поддержка @reboot/crontab -l (Local/SSH/Agent), линтер и тестовый запуск",
       "author": "Config Studio Team",
       "icon": "⏰",
@@ -386,7 +386,7 @@
     {
       "id": "explorer-plus",
       "name": "Explorer Plus",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Расширенный буфер обмена в проводнике (Ctrl+C / Ctrl+X / Ctrl+V при фокусе на дереве файлов), мультивыбор через Ctrl+Click, вставка с постфиксом _copy и групповые операции над файлами",
       "author": "Config Studio Team",
       "icon": "📁",
