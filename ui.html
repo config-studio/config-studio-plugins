@@ -1935,6 +1935,136 @@
       </div>
     </section>
 
+    <!-- 26. PROGRESS BAR -->
+    <section class="space-y-6 pt-4 border-t border-base-border">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <h2 class="text-sm font-bold uppercase tracking-wider text-gray-400 flex items-center space-x-2">
+            <span class="w-2 h-2 rounded-full bg-accent"></span>
+            <span>26. Индикатор прогресса (ProgressBar / ui.renderProgressBar)</span>
+          </h2>
+          <p class="text-xs text-gray-500 mt-1">Полосы загрузки с автоматической цветовой индикацией по порогам (auto / warn / critical)</p>
+        </div>
+        <span class="text-[11px] font-mono text-gray-500 bg-base-surface px-2.5 py-1 rounded-lg border border-base-border">&lt;ProgressBar /&gt;</span>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-base-surface border border-base-border grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="space-y-1">
+          <div class="flex justify-between text-[11px]"><span class="text-gray-400">CPU (auto &lt; 75%)</span><span class="font-mono text-emerald-400 font-semibold">38%</span></div>
+          <div class="h-1.5 w-full bg-white/10 rounded-full overflow-hidden"><div class="h-full bg-emerald-500 rounded-full" style="width: 38%"></div></div>
+        </div>
+        <div class="space-y-1">
+          <div class="flex justify-between text-[11px]"><span class="text-gray-400">RAM (warning &ge; 75%)</span><span class="font-mono text-amber-400 font-semibold">81%</span></div>
+          <div class="h-1.5 w-full bg-white/10 rounded-full overflow-hidden"><div class="h-full bg-amber-400 rounded-full" style="width: 81%"></div></div>
+        </div>
+        <div class="space-y-1">
+          <div class="flex justify-between text-[11px]"><span class="text-gray-400">Disk /var (critical &ge; 90%)</span><span class="font-mono text-rose-400 font-semibold">94%</span></div>
+          <div class="h-1.5 w-full bg-white/10 rounded-full overflow-hidden"><div class="h-full bg-rose-500 rounded-full" style="width: 94%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 27. STAT CARD & STAT GRID -->
+    <section class="space-y-6 pt-4 border-t border-base-border">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <h2 class="text-sm font-bold uppercase tracking-wider text-gray-400 flex items-center space-x-2">
+            <span class="w-2 h-2 rounded-full bg-accent"></span>
+            <span>27. Карточки метрик (StatCard / StatGrid / ui.renderStatCard)</span>
+          </h2>
+          <p class="text-xs text-gray-500 mt-1">Единые KPI-плитки для SysInfo, Traefik Doctor, Docker и Glance</p>
+        </div>
+        <span class="text-[11px] font-mono text-gray-500 bg-base-surface px-2.5 py-1 rounded-lg border border-base-border">&lt;StatCard /&gt;</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        <div class="p-3.5 rounded-xl bg-black/30 border border-emerald-500/25 space-y-2">
+          <div class="flex items-center justify-between text-xs"><span class="text-gray-400 font-medium">ЦП (CPU)</span><span class="font-mono font-bold text-emerald-400">24.8%</span></div>
+          <div class="h-1.5 w-full bg-white/10 rounded-full overflow-hidden"><div class="h-full bg-emerald-500 rounded-full" style="width: 24.8%"></div></div>
+          <div class="flex justify-between text-[11px] font-mono text-gray-400"><span>Load Avg:</span><span class="text-gray-200">0.24, 0.31, 0.29</span></div>
+        </div>
+        <div class="p-3.5 rounded-xl bg-black/30 border border-accent/30 space-y-2">
+          <div class="flex items-center justify-between text-xs"><span class="text-gray-400 font-medium">Роутеры Traefik</span><span class="font-mono font-bold text-accent">18</span></div>
+          <div class="text-[11px] text-gray-400">TLS настроено на 16 из 18 маршрутов</div>
+        </div>
+        <div class="p-3.5 rounded-xl bg-black/30 border border-rose-500/35 space-y-2">
+          <div class="flex items-center justify-between text-xs"><span class="text-gray-400 font-medium">Ошибки конфигурации</span><span class="font-mono font-bold text-rose-400">2</span></div>
+          <div class="text-[11px] text-gray-400">UNRESOLVED_MIDDLEWARE в ser-api.yml</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 28. FILTER BAR -->
+    <section class="space-y-6 pt-4 border-t border-base-border">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <h2 class="text-sm font-bold uppercase tracking-wider text-gray-400 flex items-center space-x-2">
+            <span class="w-2 h-2 rounded-full bg-accent"></span>
+            <span>28. Панель фильтрации (FilterBar / ui.renderFilterBar)</span>
+          </h2>
+          <p class="text-xs text-gray-500 mt-1">Готовая комбинация SearchInput + PillTabs (filters) + счётчик + правый слот</p>
+        </div>
+        <span class="text-[11px] font-mono text-gray-500 bg-base-surface px-2.5 py-1 rounded-lg border border-base-border">&lt;FilterBar /&gt;</span>
+      </div>
+
+      <div class="p-4 rounded-2xl bg-base-surface border border-base-border flex flex-wrap items-center justify-between gap-2.5">
+        <div class="flex flex-wrap items-center gap-2 flex-1 min-w-0">
+          <div class="relative flex items-center min-w-[210px]"><span class="absolute left-3 text-gray-400 text-xs">🔍</span><input type="text" placeholder="Поиск юнита или контейнера..." class="w-full bg-black/30 border border-base-border rounded-xl pl-8 pr-3 py-1.5 text-xs text-white focus:outline-none focus:border-accent" /></div>
+          <div class="inline-flex items-center gap-1 p-1 rounded-xl bg-black/30 border border-base-border">
+            <span class="px-2.5 py-1 rounded-lg bg-accent text-slate-950 text-xs font-semibold">Все (24)</span>
+            <span class="px-2.5 py-1 rounded-lg text-gray-400 text-xs">Active (21)</span>
+            <span class="px-2.5 py-1 rounded-lg text-rose-400 text-xs">Failed (3)</span>
+          </div>
+        </div>
+        <span class="text-[11px] font-mono text-gray-400 px-2 py-0.5 rounded-lg bg-white/5 border border-base-border">Показано: 24</span>
+      </div>
+    </section>
+
+    <!-- 29. CODE BLOCK -->
+    <section class="space-y-6 pt-4 border-t border-base-border">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <h2 class="text-sm font-bold uppercase tracking-wider text-gray-400 flex items-center space-x-2">
+            <span class="w-2 h-2 rounded-full bg-accent"></span>
+            <span>29. Блок кода и вывода (CodeBlock / ui.renderCodeBlock)</span>
+          </h2>
+          <p class="text-xs text-gray-500 mt-1">ScrollArea + нумерация строк + подсветка строки с ошибкой + встроенный CopyButton</p>
+        </div>
+        <span class="text-[11px] font-mono text-gray-500 bg-base-surface px-2.5 py-1 rounded-lg border border-base-border">&lt;CodeBlock /&gt;</span>
+      </div>
+
+      <div class="rounded-xl border border-rose-900/40 bg-black/50 overflow-hidden">
+        <div class="px-3 py-1.5 border-b border-base-border/70 bg-white/5 flex items-center justify-between text-[11px]">
+          <div class="flex items-center gap-2"><span class="font-semibold text-white">Pre-Save Guard: ser-web.yml</span><span class="px-1.5 py-0.2 rounded bg-white/10 font-mono text-[10px] uppercase text-gray-400">YAML</span></div>
+          <button onclick="demoCopyShowcase(this, 'middlewares:\n  - missing-auth', true)" class="p-1 rounded text-gray-400 hover:text-white cursor-pointer">📋</button>
+        </div>
+        <pre class="p-3 text-[11px] font-mono leading-relaxed text-gray-300"><div><span class="text-gray-500 mr-3">11</span>  middlewares:</div><div class="bg-rose-500/15 text-rose-200 font-bold px-1.5 py-0.5 rounded -mx-1 border-l-2 border-rose-500"><span class="text-rose-400 mr-3">12</span>&gt;   - missing-auth</div><div><span class="text-gray-500 mr-3">13</span>  service: web-backend</div></pre>
+      </div>
+    </section>
+
+    <!-- 30. COLLAPSIBLE -->
+    <section class="space-y-6 pt-4 border-t border-base-border">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <h2 class="text-sm font-bold uppercase tracking-wider text-gray-400 flex items-center space-x-2">
+            <span class="w-2 h-2 rounded-full bg-accent"></span>
+            <span>30. Сворачиваемая секция (Collapsible / ui.renderCollapsible)</span>
+          </h2>
+          <p class="text-xs text-gray-500 mt-1">Единый блок раскрытия деталей, стека ошибок и расширенных настроек форм</p>
+        </div>
+        <span class="text-[11px] font-mono text-gray-500 bg-base-surface px-2.5 py-1 rounded-lg border border-base-border">&lt;Collapsible /&gt;</span>
+      </div>
+
+      <div class="rounded-xl border border-base-border bg-base-surface overflow-hidden">
+        <button onclick="toggleCollapsibleDemo()" class="w-full px-3.5 py-2.5 flex items-center justify-between gap-2 hover:bg-white/5 transition cursor-pointer text-left">
+          <div class="flex items-center gap-2"><span id="collapsible-demo-chevron" class="text-accent transition-transform duration-150 inline-block">▶</span><span class="text-xs font-semibold text-white">Расширенные параметры развёртывания</span><span class="px-1.5 py-0.5 rounded bg-white/10 text-[10px] font-mono text-gray-400">3 поля</span></div>
+        </button>
+        <div id="collapsible-demo-body" class="hidden p-3.5 border-t border-base-border/60 text-xs text-gray-400">
+          Дополнительные SSH-опции, выбор порта агента и кастомный таймаут подключения.
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <!-- Interactive Dynamic Modal Overlay -->
@@ -3037,6 +3167,14 @@
         btn.textContent = prev;
         btn.classList.remove('text-emerald-400');
       }, 2000);
+    }
+
+    function toggleCollapsibleDemo() {
+      const body = document.getElementById('collapsible-demo-body');
+      const chev = document.getElementById('collapsible-demo-chevron');
+      if (!body || !chev) return;
+      const open = body.classList.toggle('hidden') === false;
+      chev.style.transform = open ? 'rotate(90deg)' : 'rotate(0deg)';
     }
 
     renderDemoLogs();
