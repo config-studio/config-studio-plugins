@@ -1,11 +1,11 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-02T13:36:32.620Z",
+  "updatedAt": "2026-12-02T18:27:44.134Z",
   "plugins": [
     {
       "id": "servers",
       "name": "Servers & Fleet Manager",
-      "version": "1.6.7",
+      "version": "1.6.9",
       "description": "Централизованное управление серверами, servers.yaml, нативный SSH/SFTP, массовая параллельная установка агентов и отправка файлов",
       "author": "Config Studio Team",
       "icon": "server",
@@ -102,12 +102,12 @@
         "Infrastructure",
         "Air-Gapped"
       ],
-      "minAppVersion": "2.3.6"
+      "minAppVersion": "2.3.18"
     },
     {
       "id": "web-devkit",
       "name": "Web DevKit",
-      "version": "1.5.2",
+      "version": "1.5.3",
       "description": "HTML & PHP Live Preview с рендерингом в реальном времени, симуляцией вкладки Chrome, сервером :8085, словарями HTML5/PHP, автозакрытием тегов, DOM-линтером и библиотекой веб-шаблонов",
       "author": "Config Studio Team",
       "icon": "🌐",
@@ -134,7 +134,7 @@
         "Blueprints",
         "Autoclose"
       ],
-      "minAppVersion": "2.3.6"
+      "minAppVersion": "2.3.18"
     },
     {
       "id": "lang-en",
@@ -225,7 +225,7 @@
     {
       "id": "traefik",
       "name": "Traefik Dynamic Configuration",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "description": "Multi-file rules directory provider, cross-file @file autocomplete, go-to-definition, rules matrix, blueprints and Traefik Doctor",
       "author": "Config Studio Team",
       "icon": "network",
@@ -267,12 +267,12 @@
         "Routing",
         "YAML"
       ],
-      "minAppVersion": "2.3.6"
+      "minAppVersion": "2.3.18"
     },
     {
       "id": "glance",
       "name": "Glance Studio",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "description": "Среда разработки дашбордов Glance: Split Preview, каталог Community Widgets с diff, $include навигация и линтер, автозакладки Alt+B, синхронизация с Traefik (batchRead/SFTP) и нативное обновление Baremetal/Docker",
       "author": "Config Studio Team",
       "icon": "📊",
@@ -296,12 +296,12 @@
         "Bookmarks",
         "YAML"
       ],
-      "minAppVersion": "2.3.6"
+      "minAppVersion": "2.3.18"
     },
     {
       "id": "docker",
       "name": "Docker & Compose Studio",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Среда Docker Compose: неблокирующая проверка docker compose config со строчными предупреждениями, поддержка Local/SSH/Agent, правая Split-панель управления стеком и минимальный конструктор сервисов",
       "author": "Config Studio Team",
       "icon": "🐳",
@@ -325,12 +325,12 @@
         "Logs",
         "YAML"
       ],
-      "minAppVersion": "2.3.6"
+      "minAppVersion": "2.3.18"
     },
     {
       "id": "systemd",
       "name": "Systemd Studio",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "description": "Управление демонами Linux: панель служб в стиле Traefik (запуск, стоп, рестарт, автозапуск), базовый конструктор .service/.timer, валидация systemd-analyze и логи journalctl в Bottom Dock",
       "author": "Config Studio Team",
       "icon": "⚙️",
@@ -353,12 +353,12 @@
         "Services",
         "Journalctl"
       ],
-      "minAppVersion": "2.3.6"
+      "minAppVersion": "2.3.18"
     },
     {
       "id": "crontab",
       "name": "Crontab Studio",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Человекочитаемый планировщик Cron: конструктор интервалов без заучивания цифр, перевод на русский язык (Humanizer), расчёт 5 запусков, поддержка @reboot/crontab -l (Local/SSH/Agent), линтер и тестовый запуск",
       "author": "Config Studio Team",
       "icon": "⏰",
@@ -381,12 +381,12 @@
         "Scheduler",
         "Linux"
       ],
-      "minAppVersion": "2.3.6"
+      "minAppVersion": "2.3.18"
     },
     {
       "id": "explorer-plus",
       "name": "Explorer Plus",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "Расширенный буфер обмена в проводнике (Ctrl+C / Ctrl+X / Ctrl+V при фокусе на дереве файлов), мультивыбор через Ctrl+Click, вставка с постфиксом _copy и групповые операции над файлами",
       "author": "Config Studio Team",
       "icon": "📁",
@@ -409,7 +409,7 @@
         "Files",
         "Multi-select"
       ],
-      "minAppVersion": "2.3.6"
+      "minAppVersion": "2.3.18"
     }
   ]
 }
