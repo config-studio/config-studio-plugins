@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-06T06:58:25.367Z",
+  "updatedAt": "2026-12-06T09:40:05.610Z",
   "plugins": [
     {
       "id": "servers",
@@ -102,7 +102,8 @@
         "Infrastructure",
         "Air-Gapped"
       ],
-      "minAppVersion": "2.3.18"
+      "minAppVersion": "2.3.18",
+      "sha256": "8a8b244e8ac39f399322d6f8480f605745457179f2ec75778bafa4492c69a5b2"
     },
     {
       "id": "web-devkit",
@@ -134,7 +135,8 @@
         "Blueprints",
         "Autoclose"
       ],
-      "minAppVersion": "2.3.18"
+      "minAppVersion": "2.3.18",
+      "sha256": "b1a2c4fe4cdeede75958efe4605539447a9d7fc733f28fd3d3940daec9780894"
     },
     {
       "id": "lang-en",
@@ -161,7 +163,8 @@
         "Language",
         "English"
       ],
-      "minAppVersion": "2.3.6"
+      "minAppVersion": "2.3.6",
+      "sha256": "3c9ac582da9a5d53617fcafa79a688796e6b34a7746a8bb0ca06a647378214a4"
     },
     {
       "id": "lang-ru",
@@ -188,7 +191,8 @@
         "Language",
         "Russian"
       ],
-      "minAppVersion": "2.3.6"
+      "minAppVersion": "2.3.6",
+      "sha256": "5912e93dd62b72ed76b0df3f6e1c9ce3921a6729028f8190e23d6cd5f2549816"
     },
     {
       "id": "lang-de",
@@ -220,7 +224,8 @@
         "German",
         "Deutsch"
       ],
-      "minAppVersion": "2.3.6"
+      "minAppVersion": "2.3.6",
+      "sha256": "e9c76c349a69541583024ba662fa4d3bb5b01b8114f8d1885fe8348e72101f4c"
     },
     {
       "id": "traefik",
@@ -267,7 +272,8 @@
         "Routing",
         "YAML"
       ],
-      "minAppVersion": "2.3.18"
+      "minAppVersion": "2.3.18",
+      "sha256": "fee25aa6fa3eddf241f06bf385d2666e4cde2314997ed74758855e64f04e6e61"
     },
     {
       "id": "glance",
@@ -296,7 +302,8 @@
         "Bookmarks",
         "YAML"
       ],
-      "minAppVersion": "2.3.18"
+      "minAppVersion": "2.3.18",
+      "sha256": "681f45c729817ef79bd70961f0bd79e4c2400892b0337534c1400d5e3be6d110"
     },
     {
       "id": "docker",
@@ -325,7 +332,8 @@
         "Logs",
         "YAML"
       ],
-      "minAppVersion": "2.3.18"
+      "minAppVersion": "2.3.18",
+      "sha256": "f8b6baa5402621eb99ec0f940b70c5583e244c19e7c13fcac23bf42074df53d2"
     },
     {
       "id": "systemd",
@@ -353,7 +361,8 @@
         "Services",
         "Journalctl"
       ],
-      "minAppVersion": "2.3.18"
+      "minAppVersion": "2.3.18",
+      "sha256": "09fd2f45cfca154f786bc67e6b63ba982f95650d2bdab78eec29a6f0c02c7805"
     },
     {
       "id": "crontab",
@@ -381,7 +390,8 @@
         "Scheduler",
         "Linux"
       ],
-      "minAppVersion": "2.3.18"
+      "minAppVersion": "2.3.18",
+      "sha256": "e43c458583e19828338df8a7d434cf3286363e99bf80aaecb39a1f083e77dde4"
     },
     {
       "id": "explorer-plus",
@@ -409,7 +419,8 @@
         "Files",
         "Multi-select"
       ],
-      "minAppVersion": "2.3.18"
+      "minAppVersion": "2.3.18",
+      "sha256": "6f30fa54d90cc36f6757dfd16294d42b5a19e3d0846dcb06d3ef238ef435ab6a"
     }
   ]
 }
