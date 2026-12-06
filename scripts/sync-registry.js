@@ -23,6 +23,22 @@ async function fetchJSON(url) {
   return JSON.parse(text);
 }
 
+async function fetchSHA256(url) {
+  try {
+    const headers = { 'User-Agent': 'ConfigStudio-RegistrySync' };
+    if (process.env.GITHUB_TOKEN) {
+      headers['Authorization'] = `Bearer ${process.env.GITHUB_TOKEN}`;
+    }
+    const res = await fetch(url, { headers });
+    if (!res.ok) return null;
+    const text = stripBOM(await res.text()).trim();
+    const match = text.match(/\b([a-fA-F0-9]{64})\b/);
+    return match ? match[1].toLowerCase() : null;
+  } catch {
+    return null;
+  }
+}
+
 async function sync() {
   let changed = false;
   for (const plugin of registry.plugins) {
@@ -50,6 +66,25 @@ async function sync() {
           console.log(`[${plugin.id}] Updating downloadUrl to: ${expectedLatestUrl}`);
           plugin.downloadUrl = expectedLatestUrl;
           changed = true;
+        }
+
+        if (!isInternalPackage && Array.isArray(latestRel.assets)) {
+          let sha = null;
+          const pkgAsset = latestRel.assets.find((a) => a.name === `${plugin.id}.cspkg`);
+          if (pkgAsset && typeof pkgAsset.digest === 'string' && pkgAsset.digest.startsWith('sha256:')) {
+            const candidate = pkgAsset.digest.slice('sha256:'.length).trim().toLowerCase();
+            if (/^[a-f0-9]{64}$/.test(candidate)) sha = candidate;
+          }
+          if (!sha) {
+            const shaAsset = latestRel.assets.find((a) => a.name === `${plugin.id}.cspkg.sha256` || a.name.endsWith('.sha256'));
+            const shaUrl = shaAsset?.browser_download_url || `${plugin.downloadUrl}.sha256`;
+            sha = await fetchSHA256(shaUrl);
+          }
+          if (sha && plugin.sha256 !== sha) {
+            console.log(`[${plugin.id}] SHA-256 updated: ${sha.slice(0, 12)}...`);
+            plugin.sha256 = sha;
+            changed = true;
+          }
         }
       } catch (err) {
         // Repository might not have releases yet (e.g. 404), keep existing configuration safely
