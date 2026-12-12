@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-12T05:40:16.857Z",
+  "updatedAt": "2026-12-12T13:22:09.797Z",
   "plugins": [
     {
       "id": "servers",
@@ -108,8 +108,8 @@
     {
       "id": "web-devkit",
       "name": "Web DevKit",
-      "version": "1.5.3",
-      "description": "HTML & PHP Live Preview с рендерингом в реальном времени, симуляцией вкладки Chrome, сервером :8085, словарями HTML5/PHP, автозакрытием тегов, DOM-линтером и библиотекой веб-шаблонов",
+      "version": "1.5.4",
+      "description": "HTML & PHP Live Preview с рендерингом в реальном времени, прокси-сервером :8095, словарями HTML5/PHP, автозакрытием тегов, DOM-линтером и настраиваемой библиотекой шаблонов Blueprints",
       "author": "Config Studio Team",
       "icon": "🌐",
       "downloadUrl": "https://github.com/config-studio/config-studio-web-devkit/releases/latest/download/web-devkit.cspkg",
@@ -118,11 +118,11 @@
       "locales": {
         "ru": {
           "name": "Web DevKit",
-          "description": "Живой предпросмотр HTML/PHP с вкладкой Chrome, рендеринг в реальном времени на каждый ввод, веб-сервер :8085, словари HTML5/PHP, автозакрытие тегов, DOM-линтер и шаблоны Blueprints"
+          "description": "Живой предпросмотр HTML/PHP с вкладкой Chrome, рендеринг в реальном времени на каждый ввод, веб-сервер :8095, словари HTML5/PHP, автозакрытие тегов, DOM-линтер и настраиваемые шаблоны Blueprints"
         },
         "en": {
           "name": "Web DevKit",
-          "description": "HTML & PHP Live Preview with Chrome tab simulation, real-time keystroke rendering, :8085 server, HTML5/PHP dictionaries, tag auto-closing, DOM linter, and Blueprints library"
+          "description": "HTML & PHP Live Preview with Chrome tab simulation, real-time keystroke rendering, :8095 proxied server, HTML5/PHP dictionaries, tag auto-closing, DOM linter, and customizable Blueprints library"
         }
       },
       "tags": [
@@ -135,8 +135,8 @@
         "Blueprints",
         "Autoclose"
       ],
-      "minAppVersion": "2.3.18",
-      "sha256": "b1a2c4fe4cdeede75958efe4605539447a9d7fc733f28fd3d3940daec9780894"
+      "minAppVersion": "2.3.28",
+      "sha256": "9da79a79bd01f2f13fdcb5024e1f08ecd7c2a9ec2f0f66dae3ef5cada84aad9a"
     },
     {
       "id": "lang-en",
