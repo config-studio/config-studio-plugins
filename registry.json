@@ -1,11 +1,11 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-22T00:18:46.449Z",
+  "updatedAt": "2026-12-22T13:47:56.996Z",
   "plugins": [
     {
       "id": "servers",
       "name": "Servers & Fleet Manager",
-      "version": "1.6.23",
+      "version": "1.6.24",
       "description": "Централизованное управление серверами, servers.yaml, нативный SSH/SFTP, массовая параллельная установка агентов и отправка файлов",
       "author": "Config Studio Team",
       "icon": "server",
@@ -103,7 +103,7 @@
         "Air-Gapped"
       ],
       "minAppVersion": "2.3.18",
-      "sha256": "be72cab052bba38dc821d212ecd470ba7c34f042a1ddaa351ae4f87ace4d093e"
+      "sha256": "83acf7b033d0e762cfcddb62c6567e48d912d2326217bcc4724045aed048bdd1"
     },
     {
       "id": "web-devkit",
